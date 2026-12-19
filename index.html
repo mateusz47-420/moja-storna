@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Technologiczny &bull; Moduł Laboratoryjny 02</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">TechnoLab<span>.pl</span></a>
+      <nav aria-label="Nawigacja główna">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Strona główna</a></li>
+          <li><a href="#artykuly">Artykuły</a></li>
+          <li><a href="#zestawienie">Zestawienie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container layout-grid">
+    <div class="content-area">
+      <section>
+        <h1>Architektura nowoczesnych witryn internetowych</h1>
+        <p>
+          Współczesna inżynieria webowa opiera się na separacji struktury dokumentu (HTML5),
+          warstwy prezentacyjnej (CSS3) oraz logiki zachowania (JavaScript).
+        </p>
+      </section>
+
+      <section id="artykuly">
+        <h2>Aktualności technologiczne</h2>
+
+        <div class="cards-grid">
+          <!-- Karta 1 -->
+          <article class="card">
+            <div class="card-body">
+              <header>
+                <h3>Wdrażanie architektury Jamstack w 2026 roku</h3>
+                <p>Autor: Jan Kowalski &bull; <time datetime="2026-10-16">16.10.2026</time></p>
+              </header>
+              <p>
+                Architektura Jamstack opiera się na wstępnie renderowanym kodzie HTML serwowanym
+                bezpośrednio z globalnej sieci dystrybucji treści (Edge CDN).
+              </p>
+              <a href="#zestawienie" class="card-btn">Porównaj modele &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Karta 2 -->
+          <article class="card">
+            <div class="card-body">
+              <header>
+                <h3>Znaczenie semantyki HTML5 dla dostępności (WCAG)</h3>
+                <p>Autor: Anna Nowak &bull; <time datetime="2026-10-18">18.10.2026</time></p>
+              </header>
+              <p>
+                Stosowanie poprawnych znaczników semantycznych zamiast kontenerów div pozwala
+                czytnikom ekranu na sprawne nawigowanie po strukturze dokumentu.
+              </p>
+              <a href="#kontakt" class="card-btn">Zapytaj eksperta &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Karta 3 -->
+          <article class="card">
+            <div class="card-body">
+              <header>
+                <h3>Dwuwymiarowe układy stron w CSS Grid Layout</h3>
+                <p>Autor: Marek Zieliński &bull; <time datetime="2026-10-20">20.10.2026</time></p>
+              </header>
+              <p>
+                Funkcja repeat(auto-fit, minmax()) pozwala budować w pełni responsywne siatki
+                komponentów bez konieczności pisania dziesiątek zapytań @media.
+              </p>
+              <a href="#artykuly" class="card-btn">Czytaj więcej &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Karta 4 -->
+          <article class="card">
+            <div class="card-body">
+              <header>
+                <h3>Optymalizacja animacji na warstwie GPU</h3>
+                <p>Autor: Ewa Wiśniewska &bull; <time datetime="2026-10-22">22.10.2026</time></p>
+              </header>
+              <p>
+                Wykorzystanie właściwości transform oraz opacity pozwala silnikowi przeglądarki
+                pominąć kosztowne przeliczanie geometrii układu (Reflow).
+              </p>
+              <a href="#artykuly" class="card-btn">Sprawdź detale &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="zestawienie">
+        <h2>Porównanie modeli architektonicznych</h2>
+        
+        <div class="table-wrap">
+          <table>
+            <caption>Tabela 1: Zestawienie cech architektury monolitycznej oraz Jamstack</caption>
+            <thead>
+              <tr>
+                <th scope="col">Parametr techniczny</th>
+                <th scope="col">Monolit (np. klasyczny WordPress)</th>
+                <th scope="col">Jamstack (np. Astro + Ghost API)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Generowanie widoku</th>
+                <td>Dynamiczne po stronie serwera (SSR / PHP)</td>
+                <td>Statyczne przed wdrożeniem (SSG / Prerender)</td>
+              </tr>
+              <tr>
+                <th scope="row">Baza danych na produkcji</th>
+                <td>Wymagana (MariaDB / MySQL)</td>
+                <td>Zbędna w warstwie serwowania (Czysty HTML)</td>
+              </tr>
+              <tr>
+                <th scope="row">Podatność na ataki SQLi</th>
+                <td>Wymaga stałego utwardzania i łatek</td>
+                <td>Brak powierzchni ataku na frontendzie</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="kontakt">
+        <h2>Formularz zgłoszeniowy</h2>
+        
+        <form action="#" method="POST" class="contact-form">
+          <div class="form-group">
+            <label for="pole-imie">Imię i nazwisko:*</label>
+            <input type="text" id="pole-imie" name="imie" required placeholder="np. Jan Kowalski" autocomplete="name">
+          </div>
+
+          <div class="form-group">
+            <label for="pole-email">Adres poczty elektronicznej:*</label>
+            <input type="email" id="pole-email" name="email" required placeholder="jan@domena.pl" autocomplete="email">
+          </div>
+
+          <div class="form-group">
+            <label for="pole-kategoria">Kategoria zapytania:</label>
+            <select id="pole-kategoria" name="kategoria">
+              <option value="architektura">Architektura systemów</option>
+              <option value="cms">Systemy CMS</option>
+              <option value="dostepnosc">Dostępność cyfrowa</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="pole-wiadomosc">Treść wiadomości:*</label>
+            <textarea id="pole-wiadomosc" name="wiadomosc" rows="5" required></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">Prześlij formularz</button>
+        </form>
+      </section>
+    </div>
+
+    <!-- Panel boczny dla siatki CSS Grid -->
+    <aside class="sidebar-area">
+      <div class="card">
+        <h3>Wydajność i Core Web Vitals</h3>
+        <blockquote>
+          <p>Statyczny kod HTML serwowany z brzegu sieci to najkrótsza droga do optymalizacji Core Web Vitals.</p>
+        </blockquote>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format&fit=crop&q=80" 
+               alt="Wykresy analityczne wydajności serwisów internetowych na ekranie monitora"
+               width="800"
+               height="450"
+               loading="lazy">
+          <figcaption>Rysunek 1: Wpływ architektury na czas TTFB</figcaption>
+        </figure>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 TechnoLab. Przedmiot: Tworzenie stron WWW oraz systemy CMS (IDEIS).</p>
+    </div>
+  </footer>
+
+</body>
+</html>
