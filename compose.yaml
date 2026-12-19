@@ -1,0 +1,26 @@
+services:
+  web:
+    image: docker.io/library/nginx:alpine
+    container_name: lab-nginx
+    restart: unless-stopped
+    ports:
+      - "${WEB_PORT:-8085}:80"
+    volumes:
+      - ./:/usr/share/nginx/html:ro
+    networks:
+      - siec-frontend
+
+  reverse-proxy:
+    image: docker.io/library/caddy:2-alpine
+    container_name: lab-caddy
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+    networks:
+      - siec-frontend
+
+networks:
+  siec-frontend:
+    driver: bridge

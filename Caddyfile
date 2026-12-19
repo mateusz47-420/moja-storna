@@ -1,0 +1,3 @@
+:8000 {
+    respond "Komunikat z serwera Caddy v2 (Reverse Proxy gotowe)" 200
+}
